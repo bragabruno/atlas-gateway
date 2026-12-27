@@ -33,7 +33,7 @@ def test_docs_disabled_in_prod() -> None:
     assert prod_app.redoc_url is None
     assert prod_app.openapi_url is None
     # Programmatic spec still available — drift + quality tests keep passing.
-    assert prod_app.openapi().get("info", {}).get("title") == "Atlas Gateway"
+    assert prod_app.openapi().get("info", {}).get("title") == "Document Research Gateway"
 
 
 def test_docs_enabled_in_dev_and_stage() -> None:
@@ -60,7 +60,7 @@ def test_swagger_ui_does_not_persist_authorization() -> None:
 
 def test_app_metadata_is_populated(spec: dict[str, Any]) -> None:
     info = spec["info"]
-    assert info["title"] == "Atlas Gateway"
+    assert info["title"] == "Document Research Gateway"
     assert info["version"], "version must be non-empty"
     assert len(info.get("description") or "") > 100, "description should be markdown-rich"
     assert info.get("contact"), "contact block missing"

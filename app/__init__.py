@@ -1,1 +1,1 @@
-"""Atlas LLM Gateway — OpenAI-compatible facade."""
+"""Document Research LLM Gateway — OpenAI-compatible facade."""

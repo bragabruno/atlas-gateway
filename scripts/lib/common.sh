@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# common.sh — shared helpers for the Atlas build scripts (logging, timing,
+# common.sh — shared helpers for the Document Research build scripts (logging, timing,
 # command checks, error trap). Source AFTER colors.sh:
 #   source scripts/lib/colors.sh
 #   source scripts/lib/common.sh

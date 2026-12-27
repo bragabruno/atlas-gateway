@@ -1,6 +1,6 @@
 """dep_audit.py — Dependency pin + minimum-age audit (XCUT-4).
 
-Enforces the Atlas supply-chain policy (atlas-docs/02 §2):
+Enforces the Document Research supply-chain policy (atlas-docs/02 §2):
 
 1. Every declared dependency MUST be pinned with an exact ``==`` version.
    Ranges (``>=``, ``~=``, ``<``, ``*``), ``@`` URLs, or ``latest`` fail.

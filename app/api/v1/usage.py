@@ -35,7 +35,7 @@ router = APIRouter()
 
 class UsageRow(BaseModel):
     app: str = Field(description="Calling app id (per-API-key label).")
-    model: str = Field(description="Provider model id or Atlas alias served.")
+    model: str = Field(description="Provider model id or Document Research alias served.")
     input_tokens: int = Field(description="Sum of prompt tokens over the window.")
     output_tokens: int = Field(description="Sum of completion tokens over the window.")
     total_cost_usd: Decimal = Field(description="Sum of `computed_cost_usd` (USD).")

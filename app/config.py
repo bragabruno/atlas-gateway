@@ -67,7 +67,7 @@ class Settings(BaseSettings):
     #: Key Vault.
     db_url: str | None = None
 
-    #: Browser origins allowed to call the gateway via CORS (e.g. the Atlas
+    #: Browser origins allowed to call the gateway via CORS (e.g. the Document Research
     #: frontend SPA). Empty (default) adds **no** CORS middleware — byte-for-byte
     #: the pre-CORS behaviour, same config-gated/default-OFF philosophy as above.
     #: Set ATLAS_CORS_ALLOW_ORIGINS (JSON list) to enable, e.g.

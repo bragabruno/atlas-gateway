@@ -1,4 +1,4 @@
-"""Locust suite for the local Atlas stack — zero-spend mock traffic.
+"""Locust suite for the local Document Research stack — zero-spend mock traffic.
 
 Stdlib + locust only, so it runs unmodified in the official locust image
 (the compose `loadtest` profile) and from a host venv (`pip install -e

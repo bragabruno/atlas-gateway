@@ -1,7 +1,7 @@
 apiVersion: v2
 name: atlas-gateway
 description: >-
-  OpenAI-compatible LLM gateway for the Atlas platform — per-key auth, rate
+  OpenAI-compatible LLM gateway for the Document Research platform — per-key auth, rate
   limiting, budget enforcement, caching, circuit breaking, and OpenTelemetry
   GenAI instrumentation. Production-shaped chart per atlas-docs/04 §4.2, §5.4
   (HPA, PDB, probes, Key Vault CSI mount, Argo Rollouts canary).
@@ -14,7 +14,7 @@ kubeVersion: ">=1.27.0-0"
 sources:
   - https://github.com/atlas-platform/atlas-gateway
 maintainers:
-  - name: Atlas Platform Engineering
+  - name: Document Research Platform Engineering
 keywords:
   - llm-gateway
   - openai-compatible

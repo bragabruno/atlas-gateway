@@ -85,7 +85,7 @@ class LoadReport:
         pct = 100 * self.successes // max(self.total_requests, 1)
         print(
             f"\n{'=' * 60}\n"
-            f"Atlas Gateway Load Test — {status}\n"
+            f"Document Research Gateway Load Test — {status}\n"
             f"{'=' * 60}\n"
             f"  Duration:       {self.duration_s}s  @  {self.target_rps} RPS target\n"
             f"  Total requests: {self.total_requests}\n"
@@ -230,7 +230,7 @@ def _build_report(
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description="Atlas gateway load test")
+    parser = argparse.ArgumentParser(description="Document Research gateway load test")
     parser.add_argument("--url", default=os.environ.get("ATLAS_LOAD_URL", _DEFAULT_URL))
     parser.add_argument("--key", default=os.environ.get("ATLAS_LOAD_KEY", _DEFAULT_KEY))
     parser.add_argument(

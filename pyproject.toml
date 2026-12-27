@@ -1,7 +1,7 @@
 [project]
 name = "atlas-gateway"
 version = "0.1.0"
-description = "Atlas LLM Gateway — OpenAI-compatible facade over OpenAI/Anthropic/Google"
+description = "Document Research LLM Gateway — OpenAI-compatible facade over OpenAI/Anthropic/Google"
 requires-python = ">=3.12"
 dependencies = [
     "fastapi==0.115.12",

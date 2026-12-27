@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# colors.sh — ANSI color definitions for the Atlas build scripts.
+# colors.sh — ANSI color definitions for the Document Research build scripts.
 # Sourced (not executed). Colors are disabled when stdout is not a TTY or when
 # NO_COLOR is set (https://no-color.org). Consumed by lib/common.sh + siblings.
 # shellcheck disable=SC2034  # these vars are used by sibling scripts that source this file.

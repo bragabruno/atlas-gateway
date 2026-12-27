@@ -1,6 +1,6 @@
-# atlas-gateway
+# Document Research Gateway
 
-OpenAI-compatible LLM Gateway for the Atlas platform. Routes chat, embedding, and model-list requests across multiple AI providers with per-key auth, rate limiting, budget enforcement, caching, circuit breaking, and full OpenTelemetry instrumentation.
+OpenAI-compatible LLM Gateway for the Document Research platform. Routes chat, embedding, and model-list requests across multiple AI providers with per-key auth, rate limiting, budget enforcement, caching, circuit breaking, and full OpenTelemetry instrumentation.
 
 ## Requirements
 

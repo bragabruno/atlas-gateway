@@ -285,9 +285,9 @@ async def get_db_pool(
 # the controller).
 bearer_scheme = HTTPBearer(
     scheme_name="BearerAuth",
-    bearerFormat="Atlas API key",
+    bearerFormat="Document Research API key",
     description=(
-        "Atlas API key sent as `Authorization: Bearer <key>`. Local dev "
+        "Document Research API key sent as `Authorization: Bearer <key>`. Local dev "
         "default is `dev-key`; real deployments source keys from Key Vault."
     ),
     auto_error=False,

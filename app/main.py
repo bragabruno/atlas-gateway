@@ -1,4 +1,4 @@
-"""FastAPI application entrypoint for the Atlas gateway."""
+"""FastAPI application entrypoint for the Document Research gateway."""
 
 from __future__ import annotations
 
@@ -32,7 +32,7 @@ def _resolve_app_version() -> str:
 _APP_VERSION = _resolve_app_version()
 
 _API_DESCRIPTION = """\
-The **Atlas Gateway** is the single OpenAI-compatible facade in front of
+The **Document Research Gateway** is the single OpenAI-compatible facade in front of
 OpenAI, Anthropic, and Google. Every LLM call from the frontend and the agent
 runtime flows through here so prompts are versionable, guardrails enforceable,
 and every call cost-traceable (ADR-014).
@@ -106,11 +106,11 @@ def create_app(settings: Settings) -> FastAPI:
     """
     docs_enabled = settings.environment != "prod"
     application = FastAPI(
-        title="Atlas Gateway",
+        title="Document Research Gateway",
         version=_APP_VERSION,
         description=_API_DESCRIPTION,
         contact={"name": "Bruno Braga", "email": "contact@bragdev.com"},
-        license_info={"name": "Internal — Atlas (Enhesa mirror)"},
+        license_info={"name": "Internal — Document Research Agents"},
         servers=[
             {"url": "http://localhost:8090", "description": "Local debug (VS Code launcher)"},
             {

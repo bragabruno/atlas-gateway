@@ -25,7 +25,7 @@ router = APIRouter()
     summary="List available models",
     description=(
         "OpenAI-compatible model list. Aggregates every model id/alias advertised "
-        "by the provider registry (OpenAI + Anthropic + Google + Atlas Mock)."
+        "by the provider registry (OpenAI + Anthropic + Google + Document Research Mock)."
     ),
     responses={401: {"model": ErrorEnvelope, "description": "Missing or invalid Bearer key."}},
 )

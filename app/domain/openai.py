@@ -19,7 +19,7 @@ from pydantic import BaseModel, ConfigDict, Field
 
 class ChatMessage(BaseModel):
     model_config = ConfigDict(
-        json_schema_extra={"example": {"role": "user", "content": "Hello, Atlas."}}
+        json_schema_extra={"example": {"role": "user", "content": "Hello there."}}
     )
 
     role: str = Field(
@@ -33,7 +33,7 @@ class ChatCompletionRequest(BaseModel):
         json_schema_extra={
             "example": {
                 "model": "mock",
-                "messages": [{"role": "user", "content": "Hello, Atlas."}],
+                "messages": [{"role": "user", "content": "Hello there."}],
                 "max_tokens": 64,
                 "temperature": 0.2,
                 "stream": False,
@@ -42,7 +42,9 @@ class ChatCompletionRequest(BaseModel):
     )
 
     model: str = Field(
-        description=("Provider model id or Atlas alias (resolved via `app.providers.registry`)."),
+        description=(
+            "Provider model id or Document Research alias (resolved via `app.providers.registry`)."
+        ),
     )
     messages: list[ChatMessage] = Field(description="Ordered conversation messages.")
     max_tokens: int | None = Field(
@@ -173,7 +175,7 @@ class ChatCompletionChunk(BaseModel):
 
 
 class Model(BaseModel):
-    id: str = Field(description="Model id or Atlas alias.")
+    id: str = Field(description="Model id or Document Research alias.")
     owned_by: str = Field(description="Provider — `openai`, `anthropic`, `google`, `atlas`.")
     object: str = Field(default="model", description="Always `model`.")
 
@@ -200,10 +202,10 @@ class ModelList(BaseModel):
 
 class EmbeddingRequest(BaseModel):
     model_config = ConfigDict(
-        json_schema_extra={"example": {"model": "mock", "input": "Hello, Atlas."}}
+        json_schema_extra={"example": {"model": "mock", "input": "Hello there."}}
     )
 
-    model: str = Field(description="Provider model id or Atlas alias.")
+    model: str = Field(description="Provider model id or Document Research alias.")
     input: str | list[str] = Field(description="One string or a batch of strings to embed.")
 
 

@@ -6,7 +6,7 @@
           "max_tokens": 64,
           "messages": [
             {
-              "content": "Hello, Atlas.",
+              "content": "Hello there.",
               "role": "user"
             }
           ],
@@ -36,7 +36,7 @@
             "type": "array"
           },
           "model": {
-            "description": "Provider model id or Atlas alias (resolved via `app.providers.registry`).",
+            "description": "Provider model id or Document Research alias (resolved via `app.providers.registry`).",
             "title": "Model",
             "type": "string"
           },
@@ -92,7 +92,7 @@
       },
       "ChatMessage": {
         "example": {
-          "content": "Hello, Atlas.",
+          "content": "Hello there.",
           "role": "user"
         },
         "properties": {
@@ -145,7 +145,7 @@
       },
       "EmbeddingRequest": {
         "example": {
-          "input": "Hello, Atlas.",
+          "input": "Hello there.",
           "model": "mock"
         },
         "properties": {
@@ -165,7 +165,7 @@
             "title": "Input"
           },
           "model": {
-            "description": "Provider model id or Atlas alias.",
+            "description": "Provider model id or Document Research alias.",
             "title": "Model",
             "type": "string"
           }
@@ -304,7 +304,7 @@
       "Model": {
         "properties": {
           "id": {
-            "description": "Model id or Atlas alias.",
+            "description": "Model id or Document Research alias.",
             "title": "Id",
             "type": "string"
           },
@@ -414,7 +414,7 @@
             "type": "integer"
           },
           "model": {
-            "description": "Provider model id or Atlas alias served.",
+            "description": "Provider model id or Document Research alias served.",
             "title": "Model",
             "type": "string"
           },
@@ -475,8 +475,8 @@
     },
     "securitySchemes": {
       "BearerAuth": {
-        "bearerFormat": "Atlas API key",
-        "description": "Atlas API key sent as `Authorization: Bearer <key>`. Local dev default is `dev-key`; real deployments source keys from Key Vault.",
+        "bearerFormat": "Document Research API key",
+        "description": "Document Research API key sent as `Authorization: Bearer <key>`. Local dev default is `dev-key`; real deployments source keys from Key Vault.",
         "scheme": "bearer",
         "type": "http"
       }
@@ -487,11 +487,11 @@
       "email": "contact@bragdev.com",
       "name": "Bruno Braga"
     },
-    "description": "The **Atlas Gateway** is the single OpenAI-compatible facade in front of\nOpenAI, Anthropic, and Google. Every LLM call from the frontend and the agent\nruntime flows through here so prompts are versionable, guardrails enforceable,\nand every call cost-traceable (ADR-014).\n\n### Authentication\nAll `/v1/*` endpoints require `Authorization: Bearer <key>`. Local dev keys\ncome from `ATLAS_API_KEYS` (default `[\"dev-key\"]`); real deployments source\nkeys from Key Vault.\n\n### Streaming\n`POST /v1/chat/completions` with `\"stream\": true` returns\n`text/event-stream` carrying OpenAI `chat.completion.chunk` deltas terminated\nby `data: [DONE]`.\n\n### Errors\n4xx/5xx responses use the `ErrorEnvelope` schema (`{detail, code?}`).\nPer-endpoint codes are documented under each operation's responses.\n",
+    "description": "The **Document Research Gateway** is the single OpenAI-compatible facade in front of\nOpenAI, Anthropic, and Google. Every LLM call from the frontend and the agent\nruntime flows through here so prompts are versionable, guardrails enforceable,\nand every call cost-traceable (ADR-014).\n\n### Authentication\nAll `/v1/*` endpoints require `Authorization: Bearer <key>`. Local dev keys\ncome from `ATLAS_API_KEYS` (default `[\"dev-key\"]`); real deployments source\nkeys from Key Vault.\n\n### Streaming\n`POST /v1/chat/completions` with `\"stream\": true` returns\n`text/event-stream` carrying OpenAI `chat.completion.chunk` deltas terminated\nby `data: [DONE]`.\n\n### Errors\n4xx/5xx responses use the `ErrorEnvelope` schema (`{detail, code?}`).\nPer-endpoint codes are documented under each operation's responses.\n",
     "license": {
-      "name": "Internal — Atlas (Enhesa mirror)"
+      "name": "Internal — Document Research Agents"
     },
-    "title": "Atlas Gateway",
+    "title": "Document Research Gateway",
     "version": "0.1.0"
   },
   "openapi": "3.1.0",
@@ -675,7 +675,7 @@
     },
     "/v1/models": {
       "get": {
-        "description": "OpenAI-compatible model list. Aggregates every model id/alias advertised by the provider registry (OpenAI + Anthropic + Google + Atlas Mock).",
+        "description": "OpenAI-compatible model list. Aggregates every model id/alias advertised by the provider registry (OpenAI + Anthropic + Google + Document Research Mock).",
         "operationId": "list_models_v1_models_get",
         "responses": {
           "200": {

@@ -2,7 +2,7 @@
 #
 # Mirrors bitbucket-pipelines.yml: orchestration-only — every gate calls a
 # versioned script under scripts/ (the single source of truth). Logic lives in
-# scripts/, not here. bitbucket-pipelines.yml is kept as the Enhesa-mirror
+# scripts/, not here. bitbucket-pipelines.yml is kept as the Bitbucket-mirror
 # reference; this file is the executable gate for github.com/bragabruno/atlas-gateway.
 # Run `make ci` locally for the full build gate. See atlas-docs/07-build-system.md.
 #
